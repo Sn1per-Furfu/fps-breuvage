@@ -2555,6 +2555,7 @@ GameObject:
   - component: {fileID: 675214337}
   - component: {fileID: 675214342}
   - component: {fileID: 675214341}
+  - component: {fileID: 675214343}
   - component: {fileID: 675214340}
   - component: {fileID: 675214339}
   - component: {fileID: 675214338}
@@ -2714,6 +2715,21 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 675214336}
   m_Mesh: {fileID: 10208, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &675214343
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 675214336}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e79c77976df765973ac6e55ad9fcea1d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Health
+  hp: 20
+  max_hp: 20
+  lc: {fileID: 827447454}
 --- !u!1 &695605628
 GameObject:
   m_ObjectHideFlags: 0
@@ -5631,6 +5647,7 @@ GameObject:
   - component: {fileID: 1325176485}
   - component: {fileID: 1325176487}
   - component: {fileID: 1325176486}
+  - component: {fileID: 1325176488}
   m_Layer: 5
   m_Name: Image
   m_TagString: Untagged
@@ -5696,6 +5713,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1325176484}
   m_CullTransparentMesh: 1
+--- !u!114 &1325176488
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1325176484}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 228b192d1352df1238ae2585866cbf9f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DisplayHealth
+  h: {fileID: 675214343}
+  d: {fileID: 2058498984}
 --- !u!1 &1352806230
 GameObject:
   m_ObjectHideFlags: 0
