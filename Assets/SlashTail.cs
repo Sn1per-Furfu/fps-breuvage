@@ -19,23 +19,26 @@ public class SlashTail : MonoBehaviour
     // Update is called once per frame
     void Update() {
         var mouse = Mouse.current;
+        Debug.Log(active);
 
         if (Mouse.current.rightButton.wasPressedThisFrame) {
+                if (!disable) {
+                    transform.position = new Vector3(player.transform.position.x + offsetStart.x, player.transform.position.y + offsetStart.y, player.transform.position.z + offsetStart.z);
+                }
                 active = true;
                 disable = false;
-                Debug.Log(active);
-                transform.position = new Vector3(player.transform.position.x + offsetStart.x, player.transform.position.y + offsetStart.y, player.transform.position.z + offsetStart.z);
+        }
+        if (active) {
+            float step =  3.5f*Time.deltaTime;
+            transform.position = Vector3.MoveTowards(transform.position, new Vector3(player.transform.position.x + offsetTarget.x, player.transform.position.y + offsetTarget.y, player.transform.position.z + offsetTarget.z), step);
         }
         if (Mouse.current.rightButton.wasReleasedThisFrame) {
                 disable = true;
                 active = false;
         }
-        if (active) {
-            float step =  2.5f* Time.deltaTime;
-            transform.position = Vector3.MoveTowards(transform.position, new Vector3(player.transform.position.x + offsetTarget.x, player.transform.position.y + offsetTarget.y, player.transform.position.z + offsetTarget.z), step);
-        }
+
         if (disable) {
-            float step =  0.4f* Time.deltaTime;
+            float step =  1.5f* Time.deltaTime;
             Vector3 fuckGoBack = new Vector3(player.transform.position.x + offsetStart.x, player.transform.position.y + offsetStart.y, player.transform.position.z + offsetStart.z); // valve dev type shit
             transform.position = Vector3.MoveTowards(transform.position, fuckGoBack, step);
             if (Vector3.Distance(transform.position,fuckGoBack) < 0.05f) {
