@@ -7058,6 +7058,7 @@ GameObject:
   - component: {fileID: 1862336711}
   - component: {fileID: 1862336714}
   - component: {fileID: 1862336715}
+  - component: {fileID: 1862336717}
   - component: {fileID: 1862336713}
   - component: {fileID: 1862336712}
   - component: {fileID: 1862336716}
@@ -7205,6 +7206,21 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 80
   m_CollisionDetection: 0
+--- !u!114 &1862336717
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1862336710}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e79c77976df765973ac6e55ad9fcea1d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Health
+  hp: 10
+  max_hp: 10
+  lc: {fileID: 0}
 --- !u!1 &1903540684
 GameObject:
   m_ObjectHideFlags: 0

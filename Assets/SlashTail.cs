@@ -29,7 +29,7 @@ public class SlashTail : MonoBehaviour
     // Update is called once per frame
     void Update() {
         var mouse = Mouse.current;
-        Debug.Log(active);
+        //Debug.Log(box.enabled);
 
         if (Mouse.current.rightButton.wasPressedThisFrame) {
                 if (!disable) {
@@ -60,6 +60,16 @@ public class SlashTail : MonoBehaviour
             }
         }
 
+    }
 
+    void OnCollisionEnter(Collision collision) {
+        if (collision.gameObject != player) {
+            Health h = collision.gameObject.GetComponent<Health>();
+            if (h) {
+                h.takeDamage(10);
+            } else {
+                Debug.Log("Mur");
+            }
+        }
     }
 }
