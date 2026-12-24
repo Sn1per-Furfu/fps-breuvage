@@ -6,7 +6,7 @@ public class SlashTail : MonoBehaviour
 
     public GameObject player;
     Vector3 offsetStart = new Vector3(-1.3f, 0f, -0.3f);
-    Vector3 offsetTarget = new Vector3(-0.4f, 0.2f, 0.7f);
+    Vector3 offsetTarget = new Vector3(-0.8f, 0.3f, 0.7f);
 
     bool active = false;
     bool disable = false;
