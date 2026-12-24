@@ -5,7 +5,6 @@ public class SlashTail : MonoBehaviour
 {
 
     public GameObject player;
-    public GameObject rot;
     Vector3 offsetStart = new Vector3(-1.3f, 0f, -0.3f);
     Vector3 offsetTarget = new Vector3(-0.4f, 0.2f, 0.7f);
 
@@ -13,8 +12,9 @@ public class SlashTail : MonoBehaviour
     bool disable = false;
 
     Vector3 mkVec(Vector3 v) {
-        float d = Vector3.Distance(player.transform.position, v);
-        return new Vector3(player.transform.position.x + Mathf.Sin(rot.transform.eulerAngles.y), v.y, player.transform.position.z + Mathf.Cos(rot.transform.eulerAngles.y));
+        Vector3 pos = new Vector3(player.transform.position.x, v.y, player.transform.position.z);
+        return pos - transform.parent.right;
+        // Jsp pourquoi sa marche mais sa marche (plus jamais)
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -45,9 +45,9 @@ public class SlashTail : MonoBehaviour
 
         if (disable) {
             float step =  1.5f* Time.deltaTime;
-            Vector3 fuckGoBack = mkVec(new Vector3(player.transform.position.x + offsetStart.x, player.transform.position.y + offsetStart.y, player.transform.position.z + offsetStart.z)); // valve dev type shit
-            transform.position = Vector3.MoveTowards(transform.position, fuckGoBack, step);
-            if (Vector3.Distance(transform.position,fuckGoBack) < 0.05f) {
+            Vector3 GoBack = mkVec(new Vector3(player.transform.position.x + offsetStart.x, player.transform.position.y + offsetStart.y, player.transform.position.z + offsetStart.z)); // valve dev type shit
+            transform.position = Vector3.MoveTowards(transform.position, GoBack, step);
+            if (Vector3.Distance(transform.position,GoBack) < 0.05f) {
                 transform.position = new Vector3(0f, 0f, 0f);
                 active = false;
                 disable = false;

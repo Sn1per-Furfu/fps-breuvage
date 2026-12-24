@@ -358,8 +358,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -798.0,
-            "y": 262.0,
+            "x": -806.0001220703125,
+            "y": 335.0000305175781,
             "width": 94.0,
             "height": 34.0
         }
@@ -521,7 +521,7 @@
     "m_PerRendererData": false,
     "m_customAttributes": [],
     "m_Value": {
-        "m_SerializedTexture": "{\"texture\":{\"fileID\":2800000,\"guid\":\"6e5935d3b28f2ee4bb6ebea223138e6d\",\"type\":3}}",
+        "m_SerializedTexture": "",
         "m_Guid": ""
     },
     "isMainTexture": false,
@@ -543,7 +543,7 @@
     "m_StageCapability": 3,
     "m_BareResource": false,
     "m_Texture": {
-        "m_SerializedTexture": "{\"texture\":{\"fileID\":2800000,\"guid\":\"6e5935d3b28f2ee4bb6ebea223138e6d\",\"type\":3}}",
+        "m_SerializedTexture": "",
         "m_Guid": ""
     },
     "m_DefaultType": 0
@@ -610,10 +610,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -532.0,
-            "y": 167.00003051757813,
-            "width": 138.00003051757813,
-            "height": 33.99998474121094
+            "x": -434.0000305175781,
+            "y": 242.0,
+            "width": 137.99996948242188,
+            "height": 34.0
         }
     },
     "m_Slots": [
@@ -729,10 +729,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -648.4039916992188,
-            "y": 391.8666687011719,
-            "width": 0.0,
-            "height": 0.0
+            "x": -627.0000610351563,
+            "y": 296.0000305175781,
+            "width": 208.00003051757813,
+            "height": 302.0000305175781
         }
     },
     "m_Slots": [
@@ -873,9 +873,9 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -379.9999694824219,
-            "y": 127.0,
-            "width": 207.9999542236328,
+            "x": -260.00006103515627,
+            "y": 200.00001525878907,
+            "width": 208.0000457763672,
             "height": 432.00006103515627
         }
     },
