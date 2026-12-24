@@ -8,6 +8,8 @@ public class SlashTail : MonoBehaviour
     Vector3 offsetStart = new Vector3(-1.3f, 0f, -0.3f);
     Vector3 offsetTarget = new Vector3(-0.8f, 0.3f, 0.7f);
 
+    BoxCollider box;
+
     bool active = false;
     bool disable = false;
 
@@ -20,6 +22,8 @@ public class SlashTail : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start() {
         transform.position = new Vector3(0f, 0f, 0f);
+        box = gameObject.GetComponent<BoxCollider>();
+        box.enabled = false;
     }
 
     // Update is called once per frame
@@ -32,6 +36,7 @@ public class SlashTail : MonoBehaviour
                     transform.position = mkVec(new Vector3(player.transform.position.x + offsetStart.x, player.transform.position.y + offsetStart.y, player.transform.position.z + offsetStart.z));
                 }
                 active = true;
+                box.enabled = true;
                 disable = false;
         }
         if (active) {
@@ -41,6 +46,7 @@ public class SlashTail : MonoBehaviour
         if (Mouse.current.rightButton.wasReleasedThisFrame) {
                 disable = true;
                 active = false;
+                box.enabled = false;
         }
 
         if (disable) {
