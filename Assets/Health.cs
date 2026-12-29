@@ -9,7 +9,7 @@ public class Health : MonoBehaviour {
     private float last = 0;
     float cooldown = 0.2f;
 
-    public ParticleSystem expl;
+    ParticleSystem expl;
     void Start() {
         expl = GameObject.Find("Damage").GetComponent<ParticleSystem>();
     }
