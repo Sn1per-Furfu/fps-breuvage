@@ -6207,6 +6207,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2353414311747499833, guid: 47e2aba814a1a442c8d65b84bb09c535, type: 3}
+      propertyPath: gun
+      value: 
+      objectReference: {fileID: 1074014675}
+    - target: {fileID: 2353414311747499833, guid: 47e2aba814a1a442c8d65b84bb09c535, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 675214336}
     - target: {fileID: 6960229306173831549, guid: 47e2aba814a1a442c8d65b84bb09c535, type: 3}
       propertyPath: m_Name
       value: Tubes (1)
@@ -13540,7 +13548,7 @@ MonoBehaviour:
   - 0.2
   - 1
   - 0.75
-  ammo: 020000000300000004000000
+  ammo: 000000000000000000000000
   currentGun: 0
 --- !u!1 &1075418210
 GameObject:
@@ -21572,7 +21580,8 @@ GameObject:
   - component: {fileID: 1408731450}
   - component: {fileID: 1408731449}
   - component: {fileID: 1408731448}
-  m_Layer: 0
+  - component: {fileID: 1408731452}
+  m_Layer: 8
   m_Name: Cube (12)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21588,8 +21597,8 @@ Transform:
   m_GameObject: {fileID: 1408731446}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -33.32, y: 0.02, z: 0.47}
-  m_LocalScale: {x: 13.395, y: 0, z: 4.2669}
+  m_LocalPosition: {x: -33.32, y: 0.02, z: 0.79}
+  m_LocalScale: {x: 13.395, y: 0.01, z: 3.5178885}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 504891632}
@@ -21686,6 +21695,33 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1408731446}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!54 &1408731452
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1408731446}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 126
+  m_CollisionDetection: 0
 --- !u!1 &1415517208
 GameObject:
   m_ObjectHideFlags: 0
@@ -22411,6 +22447,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2353414311747499833, guid: 47e2aba814a1a442c8d65b84bb09c535, type: 3}
+      propertyPath: gun
+      value: 
+      objectReference: {fileID: 1074014675}
+    - target: {fileID: 2353414311747499833, guid: 47e2aba814a1a442c8d65b84bb09c535, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 675214336}
     - target: {fileID: 6960229306173831549, guid: 47e2aba814a1a442c8d65b84bb09c535, type: 3}
       propertyPath: m_Name
       value: Tubes
@@ -23891,6 +23935,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2353414311747499833, guid: 47e2aba814a1a442c8d65b84bb09c535, type: 3}
+      propertyPath: gun
+      value: 
+      objectReference: {fileID: 1074014675}
+    - target: {fileID: 2353414311747499833, guid: 47e2aba814a1a442c8d65b84bb09c535, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 675214336}
     - target: {fileID: 6960229306173831549, guid: 47e2aba814a1a442c8d65b84bb09c535, type: 3}
       propertyPath: m_Name
       value: Tubes (2)
@@ -25303,7 +25355,7 @@ GameObject:
   - component: {fileID: 1933881337}
   - component: {fileID: 1933881334}
   m_Layer: 0
-  m_Name: Cube (3)
+  m_Name: KeyDoor
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -25415,7 +25467,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 429814e110c948ad1a6257fc1b6a9e57, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HordeDoor
-  horde: {fileID: 0}
+  horde: {fileID: 329558298}
 --- !u!1 &1945703833
 GameObject:
   m_ObjectHideFlags: 0
