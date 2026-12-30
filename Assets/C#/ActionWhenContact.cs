@@ -5,12 +5,12 @@ public class ActionWhenContact : MonoBehaviour
 {
     public GameObject thing;
     public UnityEvent stuffToDo;
-    public bool delete = false;
+    public bool DestroyOnContact = true;
 
     void OnCollisionEnter(Collision collision) {
         if (collision.gameObject == thing) {
             stuffToDo?.Invoke();
-            if (delete) {
+            if (DestroyOnContact) {
                 Destroy(gameObject);
             }
         }
