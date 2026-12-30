@@ -16,6 +16,5 @@ public class WeaponUI : MonoBehaviour
                 am[i].color = new Color(1f, 1f, 1f);
             }
         }
-
     }
 }

@@ -21,7 +21,6 @@ public class Kaboom : MonoBehaviour
                         int dmg = (int)(10/(1+d));
                         h.takeDamage(dmg);
                     }
-
                 }
             }
         }
